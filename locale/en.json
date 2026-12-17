@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "QML syntax preview",
+    "description": "Adds a QML renderer to the right-sidebar file preview with syntax highlighting, line numbers, and a copy button. Previewing stays read-only; .qml files open in this renderer by default, and plain text remains available from the viewer menu. Colors follow the DSH light and dark themes, and the renderer consumes the shared right-preview font size when @local/dsh-right-preview-font is enabled. Turning the plugin off returns .qml files to plain text."
+  }
+}

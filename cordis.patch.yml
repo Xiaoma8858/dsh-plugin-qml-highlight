@@ -1,0 +1,3 @@
+- insert:
+    - id: qml-highlight
+      name: '@local/dsh-qml-highlight'
